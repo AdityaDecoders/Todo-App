@@ -1,0 +1,149 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* LAYOUT */
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: yellow;
+  color: #033648;
+}
+
+header h1 {
+  font-size: 20px;
+}
+
+header button {
+  font-size: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* MAIN */
+.app {
+  flex: 1;
+  padding: 16px;
+  background: #f5f5f5;
+}
+
+/* INPUT */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.input-section button {
+  padding: 10px 14px;
+  background: yellow;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+section {
+  margin-bottom: 25px;
+  display: none; /* 🔥 important fix */
+}
+
+section h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+}
+
+li {
+  background: #fff;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* BUTTONS */
+.todo-buttons button {
+  margin-left: 6px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #facc15;
+}
+
+.delete-btn {
+  background: #dc2626;
+  color: #fff;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 14px;
+  background: yellow;
+  font-size: 14px;
+}
+
+/* DARK MODE */
+body.dark-mode {
+  background: #1f2937;
+  color: #fff;
+}
+
+body.dark-mode .app {
+  background: #374151;
+}
+
+body.dark-mode li {
+  background: #4b5563;
+}
+
+body.dark-mode input {
+  background: #6b7280;
+  color: #fff;
+  border: none;
+}
+
+
+/* 📱 MOBILE FIX */
+@media (max-width: 600px) {
+  .input-section {
+    flex-direction: column;
+  }
+
+  header h1 {
+    font-size: 18px;
+  }
+}
